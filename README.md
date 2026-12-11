@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Lavanya Nulu!
 
-### 💻 Aspiring Software Developer | Java Developer
+### 💻 Aspiring Software Developer | Java Developer | Full Stack Developer
 
 Welcome to my GitHub profile! I'm an aspiring software developer passionate about programming, problem-solving, and building real-world applications.
 
