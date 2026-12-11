@@ -6,7 +6,7 @@ Welcome to my GitHub profile! I'm an aspiring software developer passionate abou
 
 ## 👩‍💻 About Me
 
-- 🌱 Currently learning Java and Spring Boot.
+- 🌱 Currently learning Java Full Stack Development.
 - 💡 Interested in software development and backend technologies.
 - 💻 Enjoy building practical projects.
 - 🎯 Looking for internship and placement opportunities.
